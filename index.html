@@ -1,0 +1,512 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CHI-MG is a modern family clinic and wellness practice offering trusted medical care, pharmacy support, health checkups, vaccinations, and counseling for you and your family.">
+  <title>CHI-MG — Modern Healthcare for You and Your Family</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Top bar -->
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <span>Mon – Sat: 8:00 AM – 8:00 PM</span>
+        <span class="dot" aria-hidden="true"></span>
+        <span>Pharmacy open daily</span>
+      </div>
+      <div class="topbar-right">
+        <span><span class="topbar-label">Front desk</span> <a href="tel:+234 815 352 1254">+234 815 352 1254</a></span>
+        <span class="topbar-locations">
+          <span>Rumukrushi, Port Harcourt</span><span>Rivers State, Nigeria</span>
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="nav">
+      <a class="brand" href="index.html" aria-label="CHI-MG home">CHI-MG PHARMACY</a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="main-nav" aria-label="Primary navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+        <a href="appointments.html" class="btn btn-primary btn-arrow mobile-cta">Book Appointment</a>
+      </nav>
+      <a href="appointments.html" class="btn btn-primary btn-arrow nav-cta">Book Appointment</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" aria-label="Introduction">
+    <img class="hero-bg" src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=1800&q=80" alt="A friendly doctor in a modern clinic ready to welcome patients" fetchpriority="high" decoding="async">
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="hero-content">
+      <div class="hero-copy">
+        <p class="eyebrow">Modern Healthcare for You</p>
+        <h1>Modern Healthcare for You and Your Family</h1>
+        <p class="hero-lead">From everyday checkups and prescriptions to counseling support, we care for your whole family under one roof with warmth, expertise, and trust.</p>
+        <div class="hero-actions">
+          <a href="appointments.html" class="btn btn-light btn-arrow">Book an Appointment</a>
+          <a href="services.html" class="btn btn-ghost-light">Explore Our Services</a>
+        </div>
+      </div>
+      <div class="hero-trust">
+        <div class="trust-avatars" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&q=70" alt="">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=70" alt="">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=70" alt="">
+        </div>
+        <div class="trust-text">
+          <div class="stars" aria-label="Rated 5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>Trusted by 20+ local families</p>
+        </div>
+      </div>
+    </div>
+    <div class="hero-wordmark" aria-hidden="true">CHI-MG</div>
+  </section>
+
+  <!-- About intro -->
+  <section class="about-intro">
+    <div class="container">
+      <div class="about-intro-grid">
+        <div>
+          <p class="section-label">About Our Practice</p>
+          <h2 class="section-heading">Trusted Care, Delivered With Compassion</h2>
+        </div>
+        <div class="about-intro-right">
+          <p class="section-lead">We provide trusted medical care and wellness support designed to help you and your family stay healthy with confidence and peace of mind. Our approach focuses on creating a welcoming, professional environment where quality care is always within reach.</p>
+          <a href="about.html" class="text-link">Learn more about us</a>
+          <div class="stats-row">
+            <div class="stat-item">
+              <span class="stat-num">10<sup>+</sup></span>
+              <p>Years of care</p>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">50<sup>+</sup></span>
+              <p>Patients served</p>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">98<sup>%</sup></span>
+              <p>Patient satisfaction</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Image band -->
+  <div class="image-band">
+    <div class="image-band-frame">
+      <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1600&q=80" alt="Bright, welcoming clinic corridor with modern interiors" loading="lazy" decoding="async">
+      <div class="image-band-card">
+        <span class="card-label">A place you can trust</span>
+        <p>A calm, modern space designed around your comfort&mdash;where every visit feels personal, professional, and unhurried.</p>
+      </div>
+    </div>
+  </div>
+  <!-- Services -->
+  <section class="services-section" id="services">
+    <div class="container">
+      <div class="section-header-row">
+        <div>
+          <p class="section-label">Our Services</p>
+          <h2 class="section-heading">Complete Medical Care for Your Family</h2>
+        </div>
+        <div class="header-right">
+          <p>We offer a complete range of medical services, from everyday checkups and prescriptions to preventive care and counseling, all built around you and your family.</p>
+          <a href="services.html" class="text-link">View all services</a>
+        </div>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card">
+          <div class="service-media">
+            <img src="https://images.unsplash.com/photo-1666214280557-f1b5022eb634?auto=format&fit=crop&w=900&q=80" alt="Doctor consulting with a patient in a bright office" loading="lazy" decoding="async">
+          </div>
+          <div class="service-body">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            </div>
+            <h3>General Consultation</h3>
+            <p>Trusted everyday care from experienced doctors for checkups, common illnesses, and ongoing health concerns.</p>
+            <a href="services.html#general-consultation" class="service-link">See service detail</a>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-media">
+            <img src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80" alt="Pharmacist preparing prescriptions at a pharmacy counter" loading="lazy" decoding="async">
+          </div>
+          <div class="service-body">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2z"/><path d="M12 8v8M8 12h8"/></svg>
+            </div>
+            <h3>Pharmacy &amp; Prescriptions</h3>
+            <p>Convenient access to prescriptions, refills, and pharmacist guidance to help you manage your medications safely.</p>
+            <a href="services.html#pharmacy" class="service-link">See service detail</a>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-media">
+            <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=900&q=80" alt="Medical professional reviewing health screening results" loading="lazy" decoding="async">
+          </div>
+          <div class="service-body">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
+            </div>
+            <h3>Health Checkups &amp; Screenings</h3>
+            <p>Preventive checkups and routine screenings that help you stay ahead of health issues and feel your best.</p>
+            <a href="services.html#checkups" class="service-link">See service detail</a>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-media">
+            <img src="images/nurse_giving_drug.jpg" alt="Nurse preparing a vaccination for a patient" loading="lazy" decoding="async">
+          </div>
+          <div class="service-body">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V7l-8-4-8 4v5c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <h3>Vaccinations &amp; Immunizations</h3>
+            <p>Safe, up-to-date vaccinations for children and adults, delivered with care by qualified healthcare professionals.</p>
+            <a href="services.html#vaccinations" class="service-link">See service detail</a>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-media">
+            <img src="https://images.unsplash.com/photo-1573497620053-ea5300f94f21?auto=format&fit=crop&w=900&q=80" alt="Compassionate counselor talking with a client in a calm setting" loading="lazy" decoding="async">
+          </div>
+          <div class="service-body">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+            <h3>Counseling &amp; Mental Wellness</h3>
+            <p>Compassionate, confidential support for stress, anxiety, and emotional wellbeing&mdash;so you never have to face it alone.</p>
+            <a href="services.html#counseling" class="service-link">See service detail</a>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-media">
+            <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=900&q=80" alt="Family doctor meeting with a mother and child" loading="lazy" decoding="async">
+          </div>
+          <div class="service-body">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Family Medicine</h3>
+            <p>Whole-family care for every stage of life, from children and teens to adults and seniors, all in one trusted place.</p>
+            <a href="services.html#family-medicine" class="service-link">See service detail</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits / Why choose us -->
+  <section class="benefits-section">
+    <div class="container">
+      <div class="benefits-grid">
+        <div class="benefits-intro">
+          <p class="section-label">Why Choose CHI-MG</p>
+          <h2 class="section-heading">Professional Support Designed Around Your Needs</h2>
+          <p class="section-lead">Our team combines experience, empathy, and clinical expertise to provide personalized care for every patient who walks through our doors.</p>
+          <a href="appointments.html" class="btn btn-primary btn-arrow">Book an Appointment</a>
+          <div class="benefits-image">
+            <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=900&q=80" alt="Smiling healthcare professional in a clean modern clinic" loading="lazy" decoding="async">
+          </div>
+        </div>
+        <div class="benefits-cards">
+          <div class="benefit-card">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <h3>Confidential &amp; Safe</h3>
+            <p>Your privacy and comfort are always our priority. We provide a secure, respectful environment for every visit and conversation.</p>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <h3>Personalized Care</h3>
+            <p>Every visit is tailored to your personal health needs and goals. We listen carefully and build a care plan that fits your life.</p>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 1 0-16 0"/></svg>
+            </div>
+            <h3>Experienced Professionals</h3>
+            <p>Work with qualified doctors and healthcare professionals you can trust, backed by years of clinical experience and genuine care.</p>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <h3>Flexible Appointments</h3>
+            <p>Access care through both in-person and online appointments, with scheduling options designed to fit around your busy day.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Founder story -->
+  <section class="founder-section">
+    <div class="container">
+      <div class="founder-grid">
+        <div class="founder-media">
+          <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=1000&q=80" alt="Pharm. Musa Gift, Medical Director at CHIMG, smiling in the clinic" loading="lazy" decoding="async">
+          <div class="founder-badge">
+            <span class="name">Pharm. Musa Gift</span>
+            <span class="role">Medical Director &amp; Founder</span>
+          </div>
+        </div>
+        <div class="founder-content">
+          <p class="section-label">Our Founder Story</p>
+          <h2 class="section-heading">Helping People Build Healthier and Happier Lives</h2>
+          <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+          <p class="section-lead">Our founder believes that quality healthcare should feel approachable, supportive, and empowering. Through years of medical experience, the practice was built to provide trusted, compassionate care for individuals and families at every stage of life.</p>
+          <p class="section-lead">At CHI-MG, we bring together everyday medical care, pharmacy support, and mental wellness under one roof&mdash;so you can focus on living well while we take care of the rest.</p>
+          <div class="founder-sig">
+            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=120&q=70" alt="Portrait of Dr. Amanda Wilson" loading="lazy" decoding="async">
+            <div>
+              <span class="name">Pharm. Musa Gift</span>
+              <span class="role">Medical Director, CHI-MG Clinic</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="process-section">
+    <div class="container">
+      <div class="process-header">
+        <div>
+          <p class="section-label">How It Works</p>
+          <h2 class="section-heading">Simple Steps to Better Health</h2>
+        </div>
+        <p class="section-lead">Getting the care you need should be easy. Our simple process helps you move from your first visit to ongoing support with clarity and confidence.</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card">
+          <span class="step-num">01</span>
+          <h3>Initial Consultation</h3>
+          <p>Meet with our team to discuss your health concerns and goals in a comfortable, unhurried consultation.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">02</span>
+          <h3>Personal Assessment</h3>
+          <p>We review your history and run any needed checks to understand your needs and build the right care plan.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">03</span>
+          <h3>Personalized Treatment</h3>
+          <p>Receive treatment, prescriptions, or care tailored to you&mdash;delivered in person or through a convenient online visit.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">04</span>
+          <h3>Ongoing Care &amp; Follow-up</h3>
+          <p>Stay supported with follow-ups and ongoing guidance to keep you and your family healthy for the long term.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="testimonial-layout">
+        <div>
+          <p class="section-label">Patient Stories</p>
+          <h2 class="section-heading">Trusted by Families in Our Community</h2>
+          <p class="section-lead">We’re proud to care for the people who make our community feel like home. Here’s what our patients have to say about their experience at CHI-MG.</p>
+        </div>
+        <div class="testimonial-cards">
+          <article class="testimonial-card">
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote>“CHI-MG made our family’s healthcare feel simple and personal. From booking to follow-up, every step was handled with genuine care. We finally feel like we have a clinic we can trust.”</blockquote>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1521119989659-a83eee488004?auto=format&fit=crop&w=100&q=70" alt="Portrait of Michael Carter" loading="lazy" decoding="async">
+              <div>
+                <span class="name">Michael Carter</span>
+                <span class="meta">Port Harcourt, Nigeria &middot; Family Medicine Patient</span>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote>“The doctors here really listen. I came in for a routine checkup and left with a clear plan and real peace of mind. The clinic is calm, welcoming, and beautifully run.”</blockquote>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=100&q=70" alt="Portrait of Sarah Mitchell" loading="lazy" decoding="async">
+              <div>
+                <span class="name">Sarah Mitchell</span>
+                <span class="meta">Port Harcourt, Nigeria &middot; Health Checkup Patient</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq-section">
+    <div class="container">
+      <div class="faq-layout">
+        <div class="faq-intro">
+          <p class="section-label">Common Questions</p>
+          <h2 class="section-heading">Answers to Help You Feel at Ease</h2>
+          <p class="section-lead">A few of the questions we hear most often. If you don’t see what you’re looking for, our front desk is always happy to help.</p>
+          <a href="contact.html" class="text-link">Contact our team</a>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Do you accept walk-in patients?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer" aria-hidden="true">
+              <div class="faq-answer-inner">Yes. Walk-ins are welcome during opening hours, but booking ahead guarantees your time slot and keeps your wait short. You can book online or call our front desk.</div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Do you offer online consultations?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer" aria-hidden="true">
+              <div class="faq-answer-inner">Yes. Follow-ups, prescription reviews, and counseling sessions can often be done by video call. Your doctor will let you know when an in-person visit is needed.</div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Which insurance plans do you accept?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer" aria-hidden="true">
+              <div class="faq-answer-inner">We work with most major insurance providers. Bring your card to your first visit and our front desk will confirm your coverage before any treatment.</div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Can I refill a prescription without a visit?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer" aria-hidden="true">
+              <div class="faq-answer-inner">For ongoing medication, you can request a refill online or at the pharmacy counter. New prescriptions and dosage changes need a consultation first.</div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Is my medical information kept confidential?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer" aria-hidden="true">
+              <div class="faq-answer-inner">Always. Your records are stored securely and shared only with the care team treating you, or with your written consent. Your privacy is at the heart of everything we do.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA banner -->
+  <section class="cta-banner">
+    <img class="cta-banner-bg" src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1600&q=80" alt="Caring medical team in a clinic" loading="lazy" decoding="async">
+    <div class="cta-banner-overlay" aria-hidden="true"></div>
+    <div class="container">
+      <div class="cta-banner-inner">
+        <div>
+          <p class="section-label">Your Health, Our Priority</p>
+          <h2 class="section-heading">Ready to take the next step toward better health?</h2>
+          <p class="section-lead">Book an appointment today and experience care that’s built around you and your family.</p>
+        </div>
+        <div class="cta-actions">
+          <a href="appointments.html" class="btn btn-light btn-arrow">Book an Appointment</a>
+          <a href="contact.html" class="btn btn-ghost-light">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">CHI-MG</a>
+          <p>Modern family healthcare you can trust. Compassionate medical care, pharmacy support, and wellness services under one roof.</p>
+          <p class="footer-contact-line"><span>Front desk:</span> <a href="tel:+234 815 352 1254">+234 815 352 1254</a></p>
+          <p class="footer-contact-line"><span>Email:</span> <a href="mailto:care@chimgclinic.com">care@chimgclinic.com</a></p>
+          <p class="footer-contact-line"><span>Address:</span> Rumukrushi, Port Harcourt, Rivers State, Nigeria</p>
+        </div>
+        <div class="footer-col">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="appointments.html">Appointments</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html#general-consultation">General Consultation</a></li>
+            <li><a href="services.html#pharmacy">Pharmacy &amp; Prescriptions</a></li>
+            <li><a href="services.html#checkups">Health Checkups</a></li>
+            <li><a href="services.html#vaccinations">Vaccinations</a></li>
+            <li><a href="services.html#counseling">Counseling &amp; Wellness</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Hours</h4>
+          <ul>
+            <li><a href="appointments.html">Mon – Sat: 8:00 AM – 8:00 PM</a></li>
+            <li><a href="appointments.html">Sunday: 9:00 AM – 3:00 PM</a></li>
+            <li><a href="services.html#pharmacy">Pharmacy: Open daily</a></li>
+          </ul>
+          <h4 style="margin-top:28px;">Location</h4>
+          <ul>
+            <li><a href="contact.html#locations">Rumukrushi, Port Harcourt</a></li>
+            <li><a href="contact.html#locations">Rivers State, Nigeria</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 CHI-MG Clinic. All rights reserved.</p>
+        <div class="footer-socials" aria-label="Social media">
+          <a href="https://www.facebook.com" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.92 3.78-3.92 1.1 0 2.24.2 2.24.2v2.47H15.2c-1.24 0-1.63.78-1.63 1.58v1.88h2.78l-.44 2.91h-2.34V20A10 10 0 0 0 22 12.06z"/></svg>
+          </a>
+          <a href="https://www.instagram.com" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2C4.24 2 2 4.24 2 7v10c0 2.76 2.24 5 5 5h10c2.76 0 5-2.24 5-5V7c0-2.76-2.24-5-5-5H7zm0 2h10c1.66 0 3 1.34 3 3v10c0 1.66-1.34 3-3 3H7c-1.66 0-3-1.34-3-3V7c0-1.66 1.34-3 3-3zm11 1.5a1 1 0 100 2 1 1 0 000-2zM12 7a5 5 0 100 10 5 5 0 000-10zm0 2a3 3 0 110 6 3 3 0 010-6z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.64-1.85 3.37-1.85 3.61 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>      
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+

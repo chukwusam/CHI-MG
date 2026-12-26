@@ -1,0 +1,345 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Book an appointment at CHIMG Clinic. Choose a service, pick a location and time, and our front desk will confirm your visit within one working day.">
+  <title>Appointments — CHIMG Pharmacy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <span>Mon – Sat: 8:00 AM – 8:00 PM</span>
+        <span class="dot" aria-hidden="true"></span>
+        <span>Pharmacy open daily</span>
+      </div>
+      <div class="topbar-right">
+        <span><span class="topbar-label">Front desk</span> <a href="tel:+2348153521254">+234 815 352 1254</a></span>
+        <span class="topbar-locations">
+          <span>Rumushrushi, Port Harcourt</span><span>Rivers State, Nigeria</span>
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="nav">
+      <a class="brand" href="index.html" aria-label="CHIMG home">CHIMG</a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="main-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+        <a href="appointments.html" class="btn btn-primary btn-arrow mobile-cta">Book Appointment</a>
+      </nav>
+      <a href="appointments.html" class="btn btn-primary btn-arrow nav-cta">Book Appointment</a>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero-inner">
+        <div>
+          <p class="section-label">Book an Appointment</p>
+          <h1 class="section-heading">See a doctor this week.</h1>
+          <p class="section-lead">Pick a service, a day that works for you. Our front desk will confirm your appointment within one working day.</p>
+        </div>
+        <div class="page-hero-aside">
+          <p class="hero-contact-line">Prefer to call? <a href="tel:+2348153521254">+234 815 352 1254</a></p>
+          <p class="hero-contact-line">Walk-ins welcome during opening hours.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="appointment-layout">
+    <div class="container">
+      <div class="appointment-grid">
+        <div class="appointment-info">
+          <p class="section-label">How It Works</p>
+          <h2 class="section-heading">Three simple steps to your next visit.</h2>
+          <p class="section-lead">Booking care should feel easy. Tell us what you need and we’ll take care of the rest.</p>
+
+          <div class="expect-list">
+            <div class="expect-item">
+              <div class="expect-num">1</div>
+              <div>
+                <h3>Choose a service</h3>
+                <p>Select the care you need&mdash;from checkups and prescriptions to screenings, vaccinations, or counseling support.</p>
+              </div>
+            </div>
+            <div class="expect-item">
+              <div class="expect-num">2</div>
+              <div>
+                <h3>Pick a day and location</h3>
+                <p>Choose a time that fits your schedule and CHIMG Pharmacy is the most convenient for you. We offer A clinic in Port Harcourt, Rivers State.</p>
+              </div>
+            </div>
+            <div class="expect-item">
+              <div class="expect-num">3</div>
+              <div>
+                <h3>Get your confirmation</h3>
+                <p>Our front desk will confirm your appointment by phone or email within one working day. If you need urgent help, give us a call.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-details-card">
+            <div class="contact-detail-row">
+              <strong>Phone</strong>
+              <span><a href="tel:+2348153521254">+234 815 352 1254</a></span>
+            </div>
+            <div class="contact-detail-row">
+              <strong>Email</strong>
+              <span><a href="mailto:care@chimgclinic.com">care@chimgclinic.com</a></span>
+            </div>
+            <div class="contact-detail-row">
+              <strong>Hours</strong>
+              <span>Mon – Sat: 8:00 AM – 8:00 PM<br>Sunday: 9:00 AM – 3:00 PM</span>
+            </div>
+            <div class="contact-detail-row">
+              <strong>Note</strong>
+              <span>For medical emergencies, please call 911 or your local emergency number.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h2>Request an appointment</h2>
+          <p class="form-intro">Fill in your details below and we’ll get back to you to confirm your visit. Fields marked with <span class="req">*</span> are required. Your request is securely saved to our appointment system.</p>
+
+          <form id="appointmentForm" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="appt-name">Full name <span class="req">*</span></label>
+                <input type="text" id="appt-name" name="fullName" placeholder="Your full name" required autocomplete="name">
+              </div>
+              <div class="field">
+                <label for="appt-phone">Phone number <span class="req">*</span></label>
+                <input type="tel" id="appt-phone" name="phone" placeholder="(+234) 000-0000" required autocomplete="tel">
+              </div>
+              <div class="field">
+                <label for="appt-email">Email address <span class="req">*</span></label>
+                <input type="email" id="appt-email" name="email" placeholder="you@example.com" required autocomplete="email">
+              </div>
+              <div class="field">
+                <label for="appt-dob">Date of birth</label>
+                <input type="date" id="appt-dob" name="dob" autocomplete="bday">
+              </div>
+              <div class="field">
+                <label for="appt-service">Service needed <span class="req">*</span></label>
+                <select id="appt-service" name="service" required>
+                  <option value="" disabled selected>Select a service</option>
+                  <option value="General Consultation">General Consultation</option>
+                  <option value="Pharmacy & Prescriptions">Pharmacy &amp; Prescriptions</option>
+                  <option value="Health Checkup & Screening">Health Checkup &amp; Screening</option>
+                  <option value="Vaccination & Immunization">Vaccination &amp; Immunization</option>
+                  <option value="Counseling & Mental Wellness">Counseling &amp; Mental Wellness</option>
+                  <option value="Family Medicine">Family Medicine</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="appt-location">Preferred clinic <span class="req">*</span></label>
+                <select id="appt-location" name="location" required>
+                  <option value="" disabled selected>Select clinic</option>
+                  <option value="Rumushrushi, Port Harcourt">Rumushrushi, Port Harcourt (Main Clinic)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="appt-date">Preferred date <span class="req">*</span></label>
+                <input type="date" id="appt-date" name="date" required>
+              </div>
+              <div class="field">
+                <label for="appt-time">Preferred time <span class="req">*</span></label>
+                <select id="appt-time" name="time" required>
+                  <option value="" disabled selected>Select a time</option>
+                  <option value="8:00 AM">8:00 AM</option>
+                  <option value="9:00 AM">9:00 AM</option>
+                  <option value="10:00 AM">10:00 AM</option>
+                  <option value="11:00 AM">11:00 AM</option>
+                  <option value="12:00 PM">12:00 PM</option>
+                  <option value="1:00 PM">1:00 PM</option>
+                  <option value="2:00 PM">2:00 PM</option>
+                  <option value="3:00 PM">3:00 PM</option>
+                  <option value="4:00 PM">4:00 PM</option>
+                  <option value="5:00 PM">5:00 PM</option>
+                  <option value="6:00 PM">6:00 PM</option>
+                </select>
+              </div>
+              <div class="field full">
+                <label for="appt-visit">Visit type</label>
+                <select id="appt-visit" name="visitType">
+                  <option value="In-person visit">In-person visit</option>
+                  <option value="Online consultation">Online consultation (video call)</option>
+                </select>
+              </div>
+              <div class="field full">
+                <label for="appt-message">Anything we should know?</label>
+                <textarea id="appt-message" name="message" placeholder="Share any symptoms, concerns, or questions you'd like the doctor to know about ahead of time."></textarea>
+              </div>
+            </div>
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary btn-arrow">Request Appointment</button>
+              <p class="form-note">By submitting, you agree to be contacted by our front desk to confirm your appointment.</p>
+            </div>
+            <div id="appt-feedback" class="form-feedback" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="locations-section" id="locations">
+    <div class="container">
+      <p class="section-label">Our Location</p>
+      <h2 class="section-heading">Visit CHIMG Pharmacy at Rumushrushi, Port Harcourt.</h2>
+      <p class="section-lead">A welcoming Pharmacy in Rumushrushi, Port Harcourt, Rivers State, offering trusted care and a friendly team for you and your family.</p>
+      <div class="locations-grid" style="grid-template-columns: repeat(1, minmax(0, 1fr)); max-width: 720px;">
+        <article class="location-card">
+          <h3>CHIMG Clinic (Main Clinic)</h3>
+          <p>Rumushrushi<br>Port Harcourt, Rivers State, Nigeria</p>
+          <div class="loc-meta">
+            <span><strong>Phone:</strong> <a href="tel:+2348153521254">+234 815 352 1254</a></span>
+            <span><strong>Hours:</strong> Mon – Sat, 8:00 AM – 8:00 PM</span>
+            <span><strong>Services:</strong> All services available at our Rumushrushi clinic</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq-section">
+    <div class="container">
+      <div class="faq-layout">
+        <div class="faq-intro">
+          <p class="section-label">Before Your Visit</p>
+          <h2 class="section-heading">A few things to know.</h2>
+          <p class="section-lead">Quick answers to common questions about appointments, insurance, and what to expect.</p>
+          <a href="contact.html" class="text-link">Still have questions?</a>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Do you accept walk-in patients?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer" aria-hidden="true">
+              <div class="faq-answer-inner">Yes. Walk-ins are welcome during opening hours, but booking ahead guarantees your time slot and keeps your wait short.</div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Which insurance plans do you accept?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer" aria-hidden="true">
+              <div class="faq-answer-inner">We work with most major insurance providers. Bring your card to your first visit and our front desk will confirm your coverage before any treatment.</div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>What should I bring to my first appointment?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer" aria-hidden="true">
+              <div class="faq-answer-inner">Please bring a photo ID, your insurance card, a list of current medications, and any relevant medical records. Arriving 10 minutes early helps us get you settled comfortably.</div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Can I book an online consultation?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer" aria-hidden="true">
+              <div class="faq-answer-inner">Yes. Many follow-ups, prescription reviews, and counseling sessions can be done by video call. Select "Online consultation" in the form and we’ll send you a secure link.</div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>How do I cancel or reschedule?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer" aria-hidden="true">
+              <div class="faq-answer-inner">Just call our front desk at +234 815 352 1254 or reply to your confirmation email. We kindly ask for at least 24 hours’ notice so we can offer the slot to another patient.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">CHIMG</a>
+          <p>Modern family healthcare you can trust. Compassionate medical care, pharmacy support, and wellness services under one roof.</p>
+          <p class="footer-contact-line"><span>Front desk:</span> <a href="tel:+2348153521254">+234 815 352 1254</a></p>
+          <p class="footer-contact-line"><span>Email:</span> <a href="mailto:care@chimgclinic.com">care@chimgclinic.com</a></p>
+          <p class="footer-contact-line"><span>Address:</span> Rumushrushi, Port Harcourt, Rivers State, Nigeria</p>
+        </div>
+        <div class="footer-col">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="appointments.html">Appointments</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html#general-consultation">General Consultation</a></li>
+            <li><a href="services.html#pharmacy">Pharmacy &amp; Prescriptions</a></li>
+            <li><a href="services.html#checkups">Health Checkups</a></li>
+            <li><a href="services.html#vaccinations">Vaccinations</a></li>
+            <li><a href="services.html#counseling">Counseling &amp; Wellness</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Hours</h4>
+          <ul>
+            <li><a href="appointments.html">Mon – Sat: 8:00 AM – 8:00 PM</a></li>
+            <li><a href="appointments.html">Sunday: 9:00 AM – 3:00 PM</a></li>
+            <li><a href="services.html#pharmacy">Pharmacy: Open daily</a></li>
+          </ul>
+          <h4 style="margin-top:28px;">Location</h4>
+          <ul>
+            <li><a href="contact.html#locations">Rumushrushi, Port Harcourt</a></li>
+            <li><a href="contact.html#locations">Rivers State, Nigeria</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 CHIMG Pharmacy. All rights reserved.</p>
+        <div class="footer-socials" aria-label="Social media">
+          <a href="https://www.facebook.com" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.92 3.78-3.92 1.1 0 2.24.2 2.24.2v2.47H15.2c-1.24 0-1.63.78-1.63 1.58v1.88h2.78l-.44 2.91h-2.34V20A10 10 0 0 0 22 12.06z"/></svg>
+          </a>
+          <a href="https://www.instagram.com" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2C4.24 2 2 4.24 2 7v10c0 2.76 2.24 5 5 5h10c2.76 0 5-2.24 5-5V7c0-2.76-2.24-5-5-5H7zm0 2h10c1.66 0 3 1.34 3 3v10c0 1.66-1.34 3-3 3H7c-1.66 0-3-1.34-3-3V7c0-1.66 1.34-3 3-3zm11 1.5a1 1 0 100 2 1 1 0 000-2zM12 7a5 5 0 100 10 5 5 0 000-10zm0 2a3 3 0 110 6 3 3 0 010-6z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.64-1.85 3.37-1.85 3.61 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
